@@ -2,17 +2,19 @@ import { useState, useEffect, useRef } from 'react';
 import { useLocation } from 'react-router-dom';
 import HomePage from '@/pages/HomePage/HomePage';
 import AboutPage from '@/pages/AboutPage/AboutPage';
+import AvatarPage from '@/pages/AvatarPage/AvatarPage';
 import EducationPage from '@/pages/EducationPage/EducationPage';
 import ContactPage from '@/pages/ContactPage/ContactPage';
 import FeedbackPage from '@/pages/FeedbackPage/FeedbackPage';
 import NotFoundPage from '@/pages/NotFoundPage/NotFoundPage';
 
 // 导航栏左右顺序，用于判断滑动方向
-const PAGE_ORDER = ['/home', '/about', '/education', '/contact', '/feedback'];
+const PAGE_ORDER = ['/home', '/about', '/avatar', '/education', '/contact', '/feedback'];
 
 const PAGE_MAP: Record<string, React.ComponentType> = {
   '/home': HomePage,
   '/about': AboutPage,
+  '/avatar': AvatarPage,
   '/education': EducationPage,
   '/contact': ContactPage,
   '/feedback': FeedbackPage,

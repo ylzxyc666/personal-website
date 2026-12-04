@@ -5,6 +5,7 @@ import { t } from '@/i18n/translations';
 const NAV_ITEMS = [
   { key: 'nav.home', path: '/home' },
   { key: 'nav.about', path: '/about' },
+  { key: 'nav.avatar', path: '/avatar' },
   { key: 'nav.education', path: '/education' },
   { key: 'nav.contact', path: '/contact' },
   { key: 'nav.feedback', path: '/feedback' },

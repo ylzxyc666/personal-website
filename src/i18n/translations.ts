@@ -5,6 +5,7 @@ export const translations = {
   nav: {
     home: { zh: '首页', en: 'Home' },
     about: { zh: '关于我', en: 'About' },
+    avatar: { zh: '数字分身', en: 'Avatar' },
     education: { zh: '教育与技能', en: 'Education & Skills' },
     contact: { zh: '联系我', en: 'Contact' },
     feedback: { zh: '使用反馈', en: 'Feedback' },
@@ -150,6 +151,20 @@ export const translations = {
     polyuEmail: { zh: '香港理工大学邮箱', en: 'PolyU Email' },
     github: { zh: 'GitHub', en: 'GitHub' },
     welcomeText: { zh: '欢迎通过邮件与我交流', en: 'Feel free to reach out via email' },
+  },
+
+  // 数字分身
+  avatar: {
+    title: { zh: '数字分身', en: 'Digital Avatar' },
+    subtitle: {
+      zh: '和我的 AI 分身聊聊吧，有什么想知道的随便问～',
+      en: "Chat with my AI avatar. Feel free to ask anything!",
+    },
+    placeholder: {
+      zh: '输入你的问题...',
+      en: 'Type your question...',
+    },
+    send: { zh: '发送', en: 'Send' },
   },
 
   // 反馈
