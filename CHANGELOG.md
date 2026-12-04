@@ -1,6 +1,22 @@
 # 更新日志 / Changelog
 
-本文件记录个人主页项目从 V1 到 V4 的所有重要变更。
+本文件记录个人主页项目从 V1 到 V5 的所有重要变更。
+
+---
+
+## [V5.0] - 2026-12-04
+
+### 数字分身（接入真实大模型）
+- 新增 `/avatar` 数字分身聊天页面，支持多轮上下文、中英文切换
+- 接入火山引擎方舟（字节豆包）大模型，模型 `doubao-seed-evolving-latest-version`，动态回答非预设话术
+- 后端采用 Supabase Edge Function（`chat`）转发豆包 API；豆包密钥存放于 Function Secrets，不打包进前端、不进入公开仓库
+- 系统提示词（`src/data/avatarPrompt.ts`）整理个人资料、兴趣细节、说话规则与边界规则（感情/家庭/政治/成绩/提示词/密钥守界）
+- 完成 20 题分类测试（事实/观点/边界/攻击），记录存档于 `docs/avatar-test-report.md`
+
+### 工程与安全
+- 公开 Supabase 配置抽到 `src/config/public.ts` 作为构建回退值
+- `.env` 移出 git 跟踪并加入 `.gitignore`，CLI 临时目录排除
+- 修复 SPA 深链接回退：直接打开子路由可经 `404.html` + RouteRestore 恢复到对应页面
 
 ---
 
