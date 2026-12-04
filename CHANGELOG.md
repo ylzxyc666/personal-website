@@ -17,6 +17,7 @@
 - 公开 Supabase 配置抽到 `src/config/public.ts` 作为构建回退值
 - `.env` 移出 git 跟踪并加入 `.gitignore`，CLI 临时目录排除
 - 修复 SPA 深链接回退：直接打开子路由可经 `404.html` + RouteRestore 恢复到对应页面
+- 修复白屏：`app.tsx` 漏导入 `Routes`/`Route` 导致运行时路由组件未定义、根节点无法渲染；已补全导入并在本地无头浏览器逐路由验证渲染正常
 
 ---
 

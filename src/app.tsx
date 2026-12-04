@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate, Routes, Route } from "react-router-dom";
 import { BackgroundProvider } from "@/context/BackgroundContext";
 import { LanguageProvider } from "@/context/LanguageContext";
 import BackgroundLayer from "@/components/BackgroundLayer";
